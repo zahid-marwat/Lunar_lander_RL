@@ -28,8 +28,8 @@ Thumbs.db
 plots/
 
 # Large artifacts (don’t commit trained weights/videos by default)
-checkpoints/
-*.pt
+__pycache__/
+# *.pt
 *.pth
 
 # Demo videos / images
