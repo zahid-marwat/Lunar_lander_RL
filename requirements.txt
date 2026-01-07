@@ -1,0 +1,14 @@
+# Core
+numpy>=1.24
+# PyTorch (pick the right build for your CUDA/CPU)
+torch>=2.1
+# Gymnasium + LunarLander (Box2D)
+gymnasium[box2d]>=0.29
+
+# Optional: nicer progress / plots
+matplotlib>=3.7
+
+# Demo video recording (mp4) + frame overlay
+imageio>=2.31
+imageio-ffmpeg>=0.4.9
+pillow>=10.0
